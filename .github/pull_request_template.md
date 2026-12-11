@@ -23,5 +23,3 @@
 
 Closes #<issue>
 <!-- /land:summary -->
-
-Issue: #<issue>
